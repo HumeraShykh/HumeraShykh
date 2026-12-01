@@ -209,17 +209,6 @@ Selected private projects, described only at a high level (no public links):
   <img src="https://github-trophy.vercel.app/?username=HumeraShykh&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15" alt="GitHub trophies" />
 </div>
 
-## Contribution snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1E1B4B,50:4C1D95,100:7C3AED&section=footer" alt="" width="100%" />
 </div>
-
