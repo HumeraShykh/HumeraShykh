@@ -222,3 +222,4 @@ Selected private projects, described only at a high level (no public links):
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1E1B4B,50:4C1D95,100:7C3AED&section=footer" alt="" width="100%" />
 </div>
+
