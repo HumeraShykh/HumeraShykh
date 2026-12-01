@@ -6,7 +6,7 @@
     ✨ Humera Shaikh ✨
   </h1>
 
-  <h3>🤖 Agentic AI &amp; LLM Engineer &nbsp;|&nbsp; 🎓 MS Agentic AI, Sukkur IBA University &nbsp;|&nbsp; 📍 Sukkur, Pakistan</h3>
+  <h3>🤖 Agentic AI &amp; LLM Engineer &nbsp;|&nbsp; 🎓 MS Computer Science, Sukkur IBA University &nbsp;|&nbsp; 📍 Pakistan</h3>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4CAF50&center=true&vCenter=true&width=700&lines=Agentic+AI+and+LLM+Engineer;Master's+Student+in+Agentic+AI;I+build+multi-agent+systems+and+MCP+servers" alt="Typing roles" />
 
