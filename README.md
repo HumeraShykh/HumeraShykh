@@ -6,7 +6,7 @@
     ✨ Humera Shaikh ✨
   </h1>
 
-  <h3>🤖 Agentic AI &amp; LLM Engineer &nbsp;|&nbsp; 🎓 MS Computer Science, Sukkur IBA University &nbsp;|&nbsp; 📍 Pakistan</h3>
+  <h3>🤖 Agentic AI &amp; LLM Engineer &nbsp;|&nbsp; 🎓 MS Agentic AI, Sukkur IBA University &nbsp;|&nbsp; 📍 Sukkur, Pakistan</h3>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4CAF50&center=true&vCenter=true&width=700&lines=Agentic+AI+and+LLM+Engineer;Master's+Student+in+Agentic+AI;I+build+multi-agent+systems+and+MCP+servers" alt="Typing roles" />
 
@@ -47,7 +47,7 @@ Most recently I shipped **[CarePlus](https://github.com/HumeraShykh/careplus-age
 
     </td>
     <td valign="top" width="38%" align="center">
-      <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="Coding animation" width="280" />
+      <img src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" alt="Woman coding on a laptop" width="280" />
     </td>
   </tr>
 </table>
@@ -99,27 +99,90 @@ Most recently I shipped **[CarePlus](https://github.com/HumeraShykh/careplus-age
   </tr>
 </table>
 
+## Private &amp; client work
+
+A large part of my work lives in private repositories: **26** of my own, plus **22** private client repositories via Primus Cloud Solutions.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Private_repos-26_owned-6E56CF?style=for-the-badge" alt="26 owned private repositories" />
+  <img src="https://img.shields.io/badge/Client_work-22_private_repos-4C1D95?style=for-the-badge" alt="22 private client repositories" />
+</div>
+
+<br />
+
+Selected private projects, described only at a high level:
+
+| Project | What it is | Tech |
+| :--- | :--- | :--- |
+| **Polish Studio Luxe** | Luxury nail-art site with an AI size studio and virtual try-on | React, Vite, FastAPI, MediaPipe, YOLOv8 |
+| **VORA** | LLM-agent research on provenance-bound skill forging, with a multi-agent workspace and verifiable permissions | Python |
+| **TrueSkin AI** | Computer vision for skin analysis, treatment recommendations, and virtual nail try-on | Python |
+| **CALIX** | Autonomous intelligence OS for macOS: specialist agents, on-device reasoning, persistent memory, multimodal screen awareness, and policy-gated tools | Python |
+| **WhatsApp AI agents** | A salon assistant for booking, FAQs, reminders, and human handoff, plus a database agent for SQL, voice messages, and a real-time dashboard | TypeScript |
+| **Kids YouTube video agent** | An agent that produces daily Urdu/Hindi kids song-story videos | Python, Ollama, Edge TTS, FFmpeg |
+| **Email tracker dashboards** | Gmail activity tracking with a Chrome extension, Node.js backend, and Angular dashboard | TypeScript, Angular, Node.js |
+
+**Client work via Primus Cloud Solutions** — 22 private repositories, including AI trading and market modelling platforms, EdTech grading SaaS, and fundraising/transfer platforms. Product and client names are not listed here.
+
+> Code is private; happy to walk through it on request.
+
 ## Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,nodejs,express,fastapi,flask,postgres,sqlite,prisma,docker,sklearn,git,github,vite" alt="Tech stack icons" />
+
+<table>
+  <tr>
+    <td align="right" valign="center" width="22%"><strong>AI &amp; LLM</strong></td>
+    <td align="left" valign="center">
+      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+      <img alt="MCP" src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" />
+      <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+      <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square" />
+      <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+      <img alt="CrewAI" src="https://img.shields.io/badge/CrewAI-FF5A1F?style=flat-square" />
+      <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      <img alt="FAISS" src="https://img.shields.io/badge/FAISS-0055FF?style=flat-square" />
+      <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square" />
+      <img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" />
+      <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="center"><strong>Languages</strong></td>
+    <td align="left" valign="center">
+      <img src="https://skillicons.dev/icons?i=py,ts,js,cs,html,css" alt="Python, TypeScript, JavaScript, C#, HTML, CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="center"><strong>Frontend</strong></td>
+    <td align="left" valign="center">
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,angular" alt="React, Next.js, Tailwind, Vite, Angular" />
+      <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="center"><strong>Backend</strong></td>
+    <td align="left" valign="center">
+      <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,dotnet" alt="FastAPI, Flask, Node.js, Express, .NET" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="center"><strong>Databases</strong></td>
+    <td align="left" valign="center">
+      <img src="https://skillicons.dev/icons?i=postgres,sqlite,prisma" alt="PostgreSQL, SQLite, Prisma" />
+      <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="center"><strong>DevOps &amp; Tools</strong></td>
+    <td align="left" valign="center">
+      <img src="https://skillicons.dev/icons?i=docker,git,github" alt="Docker, Git, GitHub" />
+      <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
 </div>
-
-<details>
-<summary>AI / LLM tools I use in public repos</summary>
-<br />
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-6E56CF?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF5A1F?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0055FF?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square)
-
-</details>
 
 ## GitHub stats
 
