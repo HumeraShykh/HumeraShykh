@@ -6,9 +6,9 @@
     ✨ Humera Shaikh ✨
   </h1>
 
-  <h3>🤖 Agentic AI &amp; LLM Engineer &nbsp;|&nbsp; 🎓 MS Agentic AI, Sukkur IBA University &nbsp;|&nbsp; 📍 Sukkur, Pakistan</h3>
+  <h3>🤖 Agentic AI &amp; LLM Engineer &nbsp;|&nbsp; 🎓 MS Computer Science, Sukkur IBA University &nbsp;|&nbsp; 📍 Pakistan</h3>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4CAF50&center=true&vCenter=true&width=700&lines=Agentic+AI+and+LLM+Engineer;Master's+Student+in+Agentic+AI;I+build+multi-agent+systems+and+MCP+servers" alt="Typing roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4CAF50&center=true&vCenter=true&width=700&lines=Agentic+AI+and+LLM+Engineer;MS+Computer+Science+student+at+Sukkur+IBA;I+build+multi-agent+systems+and+MCP+servers" alt="Typing roles" />
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=HumeraShykh&style=for-the-badge&color=6E56CF&label=Profile+views" alt="Profile views" />
@@ -31,23 +31,23 @@
 Name: Humera Shaikh
 Role: Agentic AI and LLM Engineer
 Email: humeraashykh@gmail.com
-Location: Sukkur, Pakistan
-Education: MS Agentic AI, Sukkur IBA University
+Location: Pakistan
+Education: MS Computer Science, Sukkur IBA University
 Interests: [Multi-agent systems, MCP, RAG, Full-stack AI]
 ```
 
-Master's student in Agentic AI at [Sukkur IBA University](https://www.iba-suk.edu.pk/). I build multi-agent systems that call real tools, show their work, and leave a person in the loop when it matters.
+MS Computer Science student at [Sukkur IBA University](https://www.iba-suk.edu.pk/), focused on Agentic AI. I build multi-agent systems that call real tools, show their work, and leave a person in the loop when it matters.
 
 Most recently I shipped **[CarePlus](https://github.com/HumeraShykh/careplus-agentic-clinic)**, a full-stack clinic platform with a **12-agent assistant**, a **13-tool MCP server** (in-process, stdio, and HTTP), guardrails, a critic, and human-in-the-loop. The repository reports **33/33 tests**, **26/26 evals**, and **40/40 Playwright smoke checks**. I also build RAG study tools, explainable NLP matchers (no paid LLM), and offline LLM demos.
 
-- 🔭 I’m currently working on **[CarePlus](https://github.com/HumeraShykh/careplus-agentic-clinic)** for my MS Agentic AI coursework at Sukkur IBA University
+- 🔭 I’m currently working on **[CarePlus](https://github.com/HumeraShykh/careplus-agentic-clinic)** for my MS Computer Science coursework at Sukkur IBA University, with a focus on Agentic AI
 - 🌱 I’m currently learning **production multi-agent design, MCP, and RAG** in that same programme
 - 🤝 I’m open to **remote roles and selected freelance** in agentic AI, LLM engineering, and full-stack AI applications
 - 💬 Ask me about **multi-agent orchestration, MCP tool servers, RAG, and React / FastAPI / Next.js apps**
 
     </td>
     <td valign="top" width="38%" align="center">
-      <img src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" alt="Woman coding on a laptop" width="280" />
+      <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Code typing animation" width="280" />
     </td>
   </tr>
 </table>
@@ -110,17 +110,21 @@ A large part of my work lives in private repositories: **26** of my own, plus **
 
 <br />
 
-Selected private projects, described only at a high level:
+Selected private projects, described only at a high level (no public links):
 
 | Project | What it is | Tech |
 | :--- | :--- | :--- |
-| **Polish Studio Luxe** | Luxury nail-art site with an AI size studio and virtual try-on | React, Vite, FastAPI, MediaPipe, YOLOv8 |
 | **VORA** | LLM-agent research on provenance-bound skill forging, with a multi-agent workspace and verifiable permissions | Python |
-| **TrueSkin AI** | Computer vision for skin analysis, treatment recommendations, and virtual nail try-on | Python |
 | **CALIX** | Autonomous intelligence OS for macOS: specialist agents, on-device reasoning, persistent memory, multimodal screen awareness, and policy-gated tools | Python |
-| **WhatsApp AI agents** | A salon assistant for booking, FAQs, reminders, and human handoff, plus a database agent for SQL, voice messages, and a real-time dashboard | TypeScript |
+| **JobMatch AI** | Discover roles with clear match reasons, tailor ATS CVs per job, and prep interviews from the job description | TypeScript |
+| **Glow beauty salon WhatsApp AI bot** | WhatsApp salon assistant for booking, FAQs, reminders, rescheduling, lead management, human handoff, and an admin dashboard | TypeScript |
+| **WhatsApp database AI agent** | WhatsApp AI agent for SQL queries, voice messages, and database operations, with a real-time dashboard | TypeScript |
+| **S3 MCP server** | Custom MCP server for AWS S3 bucket integration | JavaScript |
+| **SMS management dashboard** | Full-stack SMS dashboard for Sukkur IBA University: single and bulk send, CSV/Excel upload, templates, and live progress tracking | ASP.NET Core 9, React, SignalR, TypeScript, SQLite |
 | **Kids YouTube video agent** | An agent that produces daily Urdu/Hindi kids song-story videos | Python, Ollama, Edge TTS, FFmpeg |
 | **Email tracker dashboards** | Gmail activity tracking with a Chrome extension, Node.js backend, and Angular dashboard | TypeScript, Angular, Node.js |
+| **Guelph street names** | Classification of 1,101 street names with confidence scores, charts, and a searchable React site | Python, React |
+| **Test management system** | Module for managing tests, projects, scheduling, and status tracking | TypeScript |
 
 **Client work via Primus Cloud Solutions** — 22 private repositories, including AI trading and market modelling platforms, EdTech grading SaaS, and fundraising/transfer platforms. Product and client names are not listed here.
 
@@ -205,16 +209,15 @@ Selected private projects, described only at a high level:
   <img src="https://github-trophy.vercel.app/?username=HumeraShykh&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15" alt="GitHub trophies" />
 </div>
 
-<details>
-<summary>Contribution snake</summary>
-<br />
+## Contribution snake
 
-The contribution snake is generated by [Platane/snk](https://github.com/Platane/snk) from `.github/workflows/snake.yml` and published to the <code>output</code> branch. It is not embedded here yet because those SVG files are not on GitHub (the workflow has not produced them). After it has been run once (Actions → generate animation → Run workflow), the images will be:
-
-- Light: <code>https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake.svg</code>
-- Dark: <code>https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake-dark.svg</code>
-
-</details>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/HumeraShykh/HumeraShykh/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1E1B4B,50:4C1D95,100:7C3AED&section=footer" alt="" width="100%" />
