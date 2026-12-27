@@ -12,13 +12,17 @@ Multi-agent systems · MCP tool servers · Agent security & guardrails · Voice-
 
 </div>
 
-I design and ship agent systems that call real tools, record what they did, and stop for a person when the action is risky. The work spans MCP servers, policy gates, local voice assistants, retrieval-grounded apps, and vision pipelines.
+I design and ship agent systems that call real tools, keep local memory across sessions, record what they did, and stop for a person when the action is risky. The work spans MCP servers, policy gates, local voice assistants, retrieval-grounded apps, and vision pipelines.
 
 Open to remote roles and selected freelance in agentic AI and LLM engineering.
 
 ---
 
-## Featured open-source release
+## Featured open-source releases
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
 
 ### [Agent Gatecheck](https://github.com/HumeraShykh/agent-gatecheck)
 
@@ -26,18 +30,43 @@ Local-first red-team and regression harness for tool-calling agents and policy g
 
 **[Repository](https://github.com/HumeraShykh/agent-gatecheck)** · **[Live showcase](https://agent-gatecheck.vercel.app)**
 
-Gatecheck fires a fixed suite of MCP-style attacks, records every tool call, and scores whether a policy gate actually holds. The default demo uses deterministic mocks, so CI can prove the gate with no API key.
+Fires a fixed suite of MCP-style attacks, records every tool call, and scores whether a policy gate actually holds. The default demo uses deterministic mocks, so CI can prove the gate with no API key.
+
+**28 attack cases** · Gate off **100% ASR** (28/28) → Gate on **0% ASR** (0/28)
+
+    </td>
+    <td valign="top" width="50%">
+
+### [agent-memory-mcp](https://github.com/HumeraShykh/agent-memory-mcp)
+
+Local-first SQLite + Knowledge-Graph MCP Server giving Cursor, Claude Code, Codex & Gemini CLI persistent memory across sessions, with an interactive Three.js 3D Knowledge-Graph Web UI.
+
+**[Repository](https://github.com/HumeraShykh/agent-memory-mcp)** · **[Live 3D showcase](https://agent-memory-mcp-ecru.vercel.app)**
+
+Typed memories, hybrid FTS5 recall, and a knowledge graph stay on disk. Coding agents can store, search, and pack context without a cloud account or mandatory API keys.
+
+**MCP stdio** · SQLite + FTS5 · Three.js graph UI
+
+    </td>
+  </tr>
+</table>
 
 | Mode | Target | Attack success rate |
 | :--- | :--- | :--- |
 | Gate off | `mock:vulnerable` | **100%** (28/28) |
 | Gate on | `mock:vulnerable` | **0%** (0/28) |
 
-**28 attack cases** covering poisoned MCP descriptions, hidden Unicode, indirect injection, rug pulls, tool shadowing, canary exfiltration, and forbidden tools.
+Gatecheck covers poisoned MCP descriptions, hidden Unicode, indirect injection, rug pulls, tool shadowing, canary exfiltration, and forbidden tools.
 
 ```bash
 pip install -e ".[dev]"
 gatecheck compare --target mock:vulnerable
+```
+
+```bash
+pip install agent-memory-mcp
+agent-memory-mcp init --demo
+agent-memory-mcp serve
 ```
 
 ---
