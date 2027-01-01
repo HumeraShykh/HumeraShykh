@@ -14,12 +14,48 @@
     <img src="https://komarev.com/ghpvc/?username=HumeraShykh&style=for-the-badge&color=6E56CF&label=Profile+views" alt="Profile views" />
     <a href="mailto:humeraashykh@gmail.com"><img src="https://img.shields.io/badge/Email-humeraashykh@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://www.linkedin.com/in/humera-shykh"><img src="https://img.shields.io/badge/LinkedIn-humera--shykh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://humerashykh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-humerashykh.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://humerashaikh.com"><img src="https://img.shields.io/badge/Portfolio-humerashaikh.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://github.com/HumeraShykh"><img src="https://img.shields.io/badge/GitHub-HumeraShykh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
 </div>
 
 ---
+
+## Start here
+
+<table>
+  <tr>
+    <td valign="top" width="33%" align="center">
+      <a href="https://github.com/HumeraShykh/ai-skills-by-job"><img src="https://stats-github-readme.vercel.app/api/pin/?username=HumeraShykh&repo=ai-skills-by-job&theme=tokyonight&hide_border=true" alt="AI Skills by Job" /></a>
+      <p>For freelancers, marketers, small-business owners, students, and job seekers: 100 original AI skills sorted by job, each with a worked example.</p>
+      <p>Install in Claude Code:<br /><code>/plugin marketplace add HumeraShykh/ai-skills-by-job</code></p>
+      <p>🌐 <a href="https://humerashykh.github.io/ai-skills-by-job/">Browse the skills</a> &nbsp;·&nbsp; <a href="https://github.com/HumeraShykh/ai-skills-by-job/releases/tag/v1.2.0">Release v1.2.0</a></p>
+    </td>
+    <td valign="top" width="33%" align="center">
+      <a href="https://github.com/HumeraShykh/agent-memory-mcp"><img src="https://stats-github-readme.vercel.app/api/pin/?username=HumeraShykh&repo=agent-memory-mcp&theme=tokyonight&hide_border=true" alt="agent-memory-mcp" /></a>
+      <p>For people using Cursor, Claude Code, Codex, or Gemini CLI: a private, on-disk memory so coding agents keep decisions and project context between sessions. No cloud account needed.</p>
+    </td>
+    <td valign="top" width="33%" align="center">
+      <a href="https://github.com/HumeraShykh/reposafe"><img src="https://stats-github-readme.vercel.app/api/pin/?username=HumeraShykh&repo=reposafe&theme=tokyonight&hide_border=true" alt="RepoSafe" /></a>
+      <p>For anyone asked to run unfamiliar code, such as a take-home test, an agent skill, or an MCP config: a read-only check that gives a SAFE, REVIEW, or DO NOT RUN verdict without running the code.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">If a repo helps you, a star on it is appreciated. Follow me to see new releases.</p>
+
+## Latest work
+
+<!-- LATEST:START -->
+| Repository | What it is |
+| :--- | :--- |
+| [idea-vault](https://github.com/HumeraShykh/idea-vault) | Idea Vault: an offline Mac app for saving ideas, with a static web demo. |
+| [ai-skills-by-job](https://github.com/HumeraShykh/ai-skills-by-job) | 100 free, original AI skills (Claude Skills format) sorted by job, each with a worked example. |
+| [reposafe](https://github.com/HumeraShykh/reposafe) | Read-only safety checker for unfamiliar repos. Scan recruiter take-home tests, AI agent skills and MCP configs for malware before you run them on your Mac. |
+| [agent-memory-mcp](https://github.com/HumeraShykh/agent-memory-mcp) | Local-first SQLite + Knowledge-Graph MCP Server giving Cursor, Claude Code, Codex &amp; Gemini CLI persistent memory across sessions. |
+| [lumina-studio](https://github.com/HumeraShykh/lumina-studio) | Lumina Studio — AI Media Studio SaaS built with Astro, 3D visuals, and Pakistani payment support |
+| [agentic-ai-skills](https://github.com/HumeraShykh/agentic-ai-skills) | 15 production-grade Agentic AI skills (SKILL.md) for Claude Code, Cursor, Codex and Gemini CLI: MCP, memory, RAG, evals, guardrails, token efficiency. |
+<!-- LATEST:END -->
 
 ## 🙋 About Me
 
@@ -87,14 +123,14 @@ Most recently I shipped **[CarePlus](https://github.com/HumeraShykh/careplus-age
   </tr>
   <tr>
     <td valign="top" width="50%" align="center">
-      <a href="https://github.com/HumeraShykh/hardwareai-os"><img src="https://stats-github-readme.vercel.app/api/pin/?username=HumeraShykh&repo=hardwareai-os&theme=tokyonight&hide_border=true" alt="HardwareAI OS" /></a>
-      <p>Offline LLM demo that drives simulated GPIO devices from an AI terminal, with camera, weather, music, and photo apps built in.</p>
-      <p>🌐 <a href="https://hardwareai-os.vercel.app">Live demo</a></p>
+      <a href="https://github.com/HumeraShykh/agent-gatecheck"><img src="https://stats-github-readme.vercel.app/api/pin/?username=HumeraShykh&repo=agent-gatecheck&theme=tokyonight&hide_border=true" alt="Agent Gatecheck" /></a>
+      <p>Local red-team and regression harness for tool-calling AI agents and policy guardrails. It runs a fixed suite of MCP-style attacks, records every tool call, and checks whether a policy gate stops them.</p>
+      <p>🌐 <a href="https://agent-gatecheck.vercel.app">Live demo</a></p>
     </td>
     <td valign="top" width="50%" align="center">
-      <a href="https://github.com/HumeraShykh/smart-exam-generator-answers"><img src="https://stats-github-readme.vercel.app/api/pin/?username=HumeraShykh&repo=smart-exam-generator-answers&theme=tokyonight&hide_border=true" alt="Smart Exam Generator" /></a>
-      <p>Six agents draft questions, map them to material, run a quality check, and export an answer key as PDF, with LangChain RAG over ChromaDB.</p>
-      <p>🌐 <a href="https://smart-exam-generator-answers-bmuknkkqdgifytnuu3qqvc.streamlit.app/">Live demo</a></p>
+      <a href="https://github.com/HumeraShykh/idea-vault"><img src="https://stats-github-readme.vercel.app/api/pin/?username=HumeraShykh&repo=idea-vault&theme=tokyonight&hide_border=true" alt="Idea Vault" /></a>
+      <p>Offline Mac app for saving screenshots of ideas with a title, notes, and category, plus a daily reminder of which idea to work on next. Ideas stay on your own disk.</p>
+      <p>🌐 <a href="https://idea-vault-five-mu.vercel.app">Live demo</a> (a preview of the offline Mac app, with sample ideas)</p>
     </td>
   </tr>
 </table>
@@ -110,23 +146,7 @@ A large part of my work lives in private repositories: **26** of my own, plus **
 
 <br />
 
-Selected private projects, described only at a high level (no public links):
-
-| Project | What it is | Tech |
-| :--- | :--- | :--- |
-| **VORA** | LLM-agent research on provenance-bound skill forging, with a multi-agent workspace and verifiable permissions | Python |
-| **CALIX** | Autonomous intelligence OS for macOS: specialist agents, on-device reasoning, persistent memory, multimodal screen awareness, and policy-gated tools | Python |
-| **JobMatch AI** | Discover roles with clear match reasons, tailor ATS CVs per job, and prep interviews from the job description | TypeScript |
-| **Glow beauty salon WhatsApp AI bot** | WhatsApp salon assistant for booking, FAQs, reminders, rescheduling, lead management, human handoff, and an admin dashboard | TypeScript |
-| **WhatsApp database AI agent** | WhatsApp AI agent for SQL queries, voice messages, and database operations, with a real-time dashboard | TypeScript |
-| **S3 MCP server** | Custom MCP server for AWS S3 bucket integration | JavaScript |
-| **SMS management dashboard** | Full-stack SMS dashboard for Sukkur IBA University: single and bulk send, CSV/Excel upload, templates, and live progress tracking | ASP.NET Core 9, React, SignalR, TypeScript, SQLite |
-| **Kids YouTube video agent** | An agent that produces daily Urdu/Hindi kids song-story videos | Python, Ollama, Edge TTS, FFmpeg |
-| **Email tracker dashboards** | Gmail activity tracking with a Chrome extension, Node.js backend, and Angular dashboard | TypeScript, Angular, Node.js |
-| **Guelph street names** | Classification of 1,101 street names with confidence scores, charts, and a searchable React site | Python, React |
-| **Test management system** | Module for managing tests, projects, scheduling, and status tracking | TypeScript |
-
-**Client work via Primus Cloud Solutions** — 22 private repositories, including AI trading and market modelling platforms, EdTech grading SaaS, and fundraising/transfer platforms. Product and client names are not listed here.
+Selected private projects include **VORA** (LLM-agent research on provenance-bound skill forging) and a custom **S3 MCP server**. Client work via Primus Cloud Solutions includes AI trading and market modelling platforms, EdTech grading SaaS, and fundraising platforms.
 
 > Code is private; happy to walk through it on request.
 

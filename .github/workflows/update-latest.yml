@@ -1,0 +1,33 @@
+name: Update latest work
+
+on:
+  schedule:
+    # Daily at 03:17 UTC (08:17 PKT)
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-latest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh the Latest work section
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_latest.py
+
+      - name: Commit if the README changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No change to commit."
+            exit 0
+          fi
+          git config user.name "Humera Shaikh"
+          git config user.email "HumeraShykh@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update Latest work on profile README"
+          git push
